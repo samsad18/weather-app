@@ -1,0 +1,118 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    color: #fff;
+    background-color: transparent;
+}
+
+#container {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background-image: url('https://play-lh.googleusercontent.com/pXn5gZYTebtoEeQDkGh8Qz88EclFnZ9v_cGasmKvsvRBU8CKnkvFv26yaF1vbK066Q');
+    display: flex;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#container #location {
+    height: 70px;
+    width: 100%;
+    position: absolute;
+    top: 10%;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+#container input {
+    height: 50px;
+    width: 150px;
+    margin: 0 20px;
+    padding: 0 20px;
+    border: none;
+    outline: none;
+    background: white;
+    font-size: 20px;
+    color: black;
+}
+
+#container input::placeholder {
+    color: #000000d0;
+}
+
+#container input[type="submit"] {
+    cursor: pointer;
+    width: 150px;
+    background: #000000d0;
+    color: white;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+#tempIcon {
+    height: 120px;
+    width: 120px;
+    position: absolute;
+    top: 35%;
+    left: 60%;
+}
+
+#weatherCountry {
+    font-size: 40px;
+    position: absolute;
+    top: 30%;
+    margin-left: auto;
+    margin-right: 15%;
+}
+
+#temperature {
+    font-size: 35px;
+    position: absolute;
+    top: 24%;
+    left: 37%;
+}
+
+#weatherDescription {
+    font-size: 20px;
+    text-transform: capitalize;
+    position: absolute;
+    bottom: 38%;
+    left: 75%;
+}
+
+#container ul {
+    position: absolute;
+    bottom: 10%;
+    left: auto;
+    right: auto;
+    margin-right: 5%;
+}
+
+#container ul li {
+    font-size: 20px;
+    margin: 20px 0;
+    list-style-type: none;
+}
+
+.features {
+    justify-content: center;
+}
+
+.flex {
+    background: #393939d0;
+    color: white;
+    padding: 2em;
+    border-radius: 25px;
+    width: 78%;
+    max-width: 550px;
+    height: 40rem;
+    margin: 1em auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
